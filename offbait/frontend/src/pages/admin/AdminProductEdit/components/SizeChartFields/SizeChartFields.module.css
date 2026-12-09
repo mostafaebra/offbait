@@ -1,0 +1,9 @@
+.fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+.fieldset legend { margin-bottom: 8px; padding: 0; }
+.table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 12px; text-align: left; }
+.table th { padding: 4px 2px; font-size: 11px; overflow: hidden; text-overflow: ellipsis; }
+.table th:first-child { width: 44px; }
+.table td { padding: 2px; }
+.table input { width: 100%; min-height: 44px; padding: 6px; font-size: 16px; background: var(--white); border: 1px solid #9aa4b1; border-radius: var(--radius); }
+.table input[aria-invalid='true'] { border-color: var(--error); }
+.error { color: var(--error); font-size: 13px; font-weight: 600; }

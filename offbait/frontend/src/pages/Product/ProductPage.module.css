@@ -1,0 +1,11 @@
+.crumbs { display: none; padding-block: 14px; font-size: 11px; }
+.crumbs a, .crumbsPhone a { text-decoration: none; }
+.crumbsPhone { font-size: 11px; margin-bottom: -8px; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; padding-top: 10px; }
+.price { font-size: 18px; font-weight: 600; }
+.related { display: flex; flex-direction: column; gap: 16px; padding-block: 40px 56px; }
+@media (min-width: 900px) {
+  .layout { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px; padding-top: 0; }
+  .crumbs { display: block; }
+  .crumbsPhone { display: none; }
+}

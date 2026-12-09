@@ -1,0 +1,4 @@
+.content { padding-block: 20px 24px; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.marker { max-width: 200px; }
+.values { border-top: 1px solid var(--line); }

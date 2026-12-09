@@ -1,0 +1,15 @@
+.fieldset { margin: 0; padding: 0; border: 0; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+.fieldset legend { margin-bottom: 8px; padding: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips button { min-width: 48px; min-height: 44px; padding: 0 10px; border: 1px solid var(--navy); border-radius: var(--radius); font-weight: 700; font-size: 13px; }
+.chips button[aria-pressed='true'] { background: var(--navy); color: var(--salt); }
+.custom { display: flex; align-items: center; gap: 12px; }
+.custom input, .stocks input { min-height: 44px; padding: 8px; font-size: 16px; background: var(--white); border: 1px solid #9aa4b1; border-radius: var(--radius); }
+.custom input { width: 130px; }
+.custom button { min-height: 44px; }
+.stocks { display: grid; grid-template-columns: repeat(auto-fill, minmax(80px, 1fr)); gap: 8px; }
+.stocks label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 700; }
+.stocks input { width: 100%; text-align: center; }
+.stocks input[aria-invalid='true'] { border-color: var(--error); }
+.hint { font-size: 12px; }
+.error { color: var(--error); font-size: 13px; font-weight: 600; }

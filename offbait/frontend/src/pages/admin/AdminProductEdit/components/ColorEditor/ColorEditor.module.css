@@ -1,0 +1,11 @@
+.title { display: flex; align-items: center; gap: 10px; overflow-wrap: anywhere; }
+.swatch { flex: none; width: 24px; height: 24px; border-radius: 50%; border: 1px solid var(--line); }
+.nameRow { display: grid; grid-template-columns: minmax(0, 1fr) 64px; gap: 12px; align-items: start; }
+.picker { display: flex; flex-direction: column; gap: 8px; }
+.picker input { width: 100%; height: 50px; padding: 4px; background: var(--white); border: 1px solid #9aa4b1; border-radius: var(--radius); cursor: pointer; }
+.check { display: flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 600; font-size: 14px; }
+.check input { width: 20px; height: 20px; accent-color: var(--purple); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.delete { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-left: auto; color: var(--error); font-size: 13px; font-weight: 600; }
+.state { font-size: 13px; font-weight: 600; }
+.state:empty { display: none; }

@@ -1,0 +1,8 @@
+.card { background: var(--white); border: 1px solid var(--line); padding: 14px; display: flex; flex-direction: column; gap: 14px; }
+.head { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; }
+.thumbs { display: flex; gap: 6px; flex-wrap: wrap; }
+.thumbs img { width: 44px; border: 1px solid var(--line); }
+.facts { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 8px; margin: 0; font-size: 13px; }
+.facts dt { font-size: 10px; margin-bottom: 4px; }
+.facts dd { margin: 0; }
+.card > a { align-self: flex-start; min-height: 44px; }

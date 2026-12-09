@@ -1,0 +1,6 @@
+.items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.items li { display: grid; grid-template-columns: 48px 1fr auto; gap: 10px; align-items: center; font-size: 12px; }
+.thumb { position: relative; }
+.thumb b { position: absolute; top: -6px; right: -6px; width: 18px; height: 18px; border-radius: 50%; background: var(--navy); color: var(--white); font-size: 10px; line-height: 18px; text-align: center; }
+.name { display: flex; flex-direction: column; text-transform: uppercase; }
+.name .muted, .name span { text-transform: none; }

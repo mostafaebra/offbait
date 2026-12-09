@@ -1,0 +1,18 @@
+.hero { display: grid; grid-template-areas: 'copy' 'photos' 'marker'; gap: 20px; padding-block: 20px 28px; }
+.copy { grid-area: copy; display: flex; flex-direction: column; gap: 12px; }
+.title { font-size: clamp(52px, 16vw, 64px); max-width: 5.5em; text-wrap: wrap; }
+.cta { margin-top: 4px; }
+.photos { grid-area: photos; position: relative; width: 100%; max-width: 440px; justify-self: center; aspect-ratio: 1 / 1.05; }
+.front, .back { position: absolute; width: 60%; background: var(--salt); box-shadow: 0 14px 28px rgb(30 58 95 / 0.22); }
+.front { left: 0; top: 0; rotate: -3deg; }
+.back { right: 0; bottom: 0; rotate: 3deg; }
+.bubbles { position: absolute; right: 8%; top: 0; }
+.marker { grid-area: marker; }
+@media (min-width: 900px) {
+  .hero { grid-template-columns: 1fr 1fr; grid-template-areas: 'copy photos' 'marker photos'; align-items: center; padding-block: 48px 64px; column-gap: 40px; }
+  .copy { align-self: end; }
+  .marker { align-self: start; }
+  .title { font-size: clamp(66px, 7.500vw, 104px); }
+  .cta { align-self: flex-start; min-width: 180px; }
+  .photos { max-width: 560px; }
+}

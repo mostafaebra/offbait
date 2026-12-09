@@ -1,0 +1,2 @@
+.hero { display: flex; justify-content: center; align-items: flex-start; gap: 12px; padding: 24px; background: var(--salt); }
+.edge { background: var(--salt); }

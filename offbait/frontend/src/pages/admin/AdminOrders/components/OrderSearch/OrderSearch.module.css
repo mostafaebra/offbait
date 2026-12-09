@@ -1,0 +1,3 @@
+.search { display: flex; flex-wrap: wrap; gap: 8px; }
+.search input { flex: 1 1 220px; min-width: 0; min-height: 46px; padding: 10px 12px; font-size: 16px; background: var(--white); border: 1px solid #9aa4b1; border-radius: var(--radius); }
+.search button { min-height: 46px; padding: 0 16px; }

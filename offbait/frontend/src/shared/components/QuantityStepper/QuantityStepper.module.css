@@ -1,0 +1,4 @@
+.stepper { display: inline-flex; align-items: center; background: var(--white); border: 1px solid #9aa4b1; border-radius: var(--radius); align-self: flex-start; }
+.stepper button { width: 44px; height: 44px; display: grid; place-items: center; }
+.stepper button:disabled { opacity: 0.35; }
+.stepper output { min-width: 24px; text-align: center; font-weight: 700; }

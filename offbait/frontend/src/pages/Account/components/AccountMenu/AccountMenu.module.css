@@ -1,0 +1,2 @@
+.menu { display: flex; flex-direction: column; gap: 6px; }
+.row { display: grid; grid-template-columns: 18px 1fr 16px; align-items: center; gap: 12px; min-height: 50px; padding: 0 14px; background: var(--salt); border: 1px solid var(--line); text-decoration: none; text-align: left; width: 100%; }

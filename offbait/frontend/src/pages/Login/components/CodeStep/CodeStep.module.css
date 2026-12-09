@@ -1,0 +1,2 @@
+.links { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.links button { min-height: 44px; }

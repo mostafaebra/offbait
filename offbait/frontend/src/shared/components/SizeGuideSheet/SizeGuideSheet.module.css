@@ -1,0 +1,7 @@
+.scroll { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; background: var(--white); font-size: 13px; text-align: left; }
+.table th, .table td { padding: 10px 8px; border-bottom: 1px solid var(--line); }
+.table thead th { background: var(--navy); color: var(--salt); font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; }
+.unit { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 13px; }
+.how { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 0; font-size: 13px; }
+.how dd { margin: 0; }

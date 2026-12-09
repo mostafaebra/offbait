@@ -1,0 +1,2 @@
+.policy { display: flex; justify-content: space-between; align-items: center; min-height: 46px; border-bottom: 1px solid var(--line); font-weight: 600; }
+.ask { display: flex; flex-direction: column; gap: 10px; background: var(--navy); color: var(--salt); padding: 14px; }

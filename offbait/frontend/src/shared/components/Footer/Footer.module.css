@@ -1,0 +1,26 @@
+.footer { background: var(--navy); color: var(--salt); font-size: 13px; padding-block: 24px 16px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: 'brand brand' 'shop legal' 'about legal' 'social social' 'copy copy'; column-gap: 16px; }
+.brand { grid-area: brand; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; margin-bottom: 16px; }
+.tagline { color: var(--beige); }
+.shop { grid-area: shop; }
+.about { grid-area: about; }
+.legal { grid-area: legal; }
+.social { grid-area: social; margin-top: 18px; }
+.grid nav { display: flex; flex-direction: column; align-self: start; }
+.grid nav a { display: flex; align-items: center; min-height: 36px; text-decoration: none; }
+.grid nav a:hover { text-decoration: underline; }
+.grid nav .main { font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+.grid nav .wideOnly, span.wideOnly { display: none; }
+.title { display: none; color: var(--beige); margin-bottom: 8px; }
+.copy { grid-area: copy; border-top: 1px solid rgb(246 242 233 / 0.25); padding-top: 14px; margin-top: 18px; font-size: 11px; }
+@media (min-width: 900px) {
+  .footer { padding-block: 40px 20px; }
+  .grid { grid-template-columns: 2.5fr 1fr 1fr 1fr; grid-template-areas: 'brand shop about legal' 'social shop about legal' 'copy copy copy copy'; grid-template-rows: auto 1fr auto; }
+  .brand { margin-bottom: 0; }
+  .social { margin-top: 12px; }
+  .title { display: block; }
+  .grid nav .main { font-size: 13px; font-weight: 400; letter-spacing: normal; text-transform: none; }
+  .grid nav .wideOnly { display: flex; }
+  span.wideOnly { display: inline; }
+  .phoneOnly { display: none; }
+}

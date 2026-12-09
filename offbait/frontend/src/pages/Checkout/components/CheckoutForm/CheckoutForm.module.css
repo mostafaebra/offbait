@@ -1,0 +1,4 @@
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+.check { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+.check input { width: 18px; height: 18px; accent-color: var(--navy); }
+.method { display: flex; align-items: center; gap: 8px; }

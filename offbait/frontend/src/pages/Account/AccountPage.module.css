@@ -1,0 +1,4 @@
+.page { padding-block: 18px 48px; }
+.head { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
+.head h2 { font-size: 24px; }
+.head a { display: flex; align-items: center; gap: 6px; text-decoration: none; min-height: 44px; }

@@ -1,0 +1,7 @@
+.page { flex: 1; display: flex; flex-direction: column; background: var(--salt); }
+.content { width: 100%; max-width: 420px; margin: auto; padding: 32px var(--gutter) 16px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; }
+.logo { position: relative; }
+.bubbles { position: absolute; right: -28px; top: -12px; }
+.foot { width: 100%; max-width: 420px; margin-inline: auto; display: flex; align-items: flex-end; gap: 8px; padding-inline: var(--gutter); }
+.foot p { color: var(--purple); padding-bottom: 12px; font-size: 22px; }
+.band { height: 12px; background: var(--navy); }

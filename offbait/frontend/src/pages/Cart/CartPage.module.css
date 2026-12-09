@@ -1,0 +1,9 @@
+.page { padding-block: 18px 40px; }
+.count { font-size: 24px; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 12px; }
+.lines { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.back { display: none; }
+@media (min-width: 900px) {
+  .layout { grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr); gap: 32px; }
+  .back { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; text-decoration: none; }
+}

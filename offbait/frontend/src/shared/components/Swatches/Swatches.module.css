@@ -1,0 +1,10 @@
+.set { border: 0; margin: 0; padding: 0; }
+.name { font-weight: 400; }
+.row { display: flex; gap: 8px; margin-top: 10px; }
+.swatch, .dot { display: grid; place-items: center; border: 2px solid transparent; border-radius: 50%; }
+.swatch { width: 44px; height: 44px; }
+.swatch span { width: 32px; height: 32px; border-radius: 50%; }
+.small { display: flex; gap: 2px; }
+.dot { width: 18px; height: 18px; }
+.dot span { width: 10px; height: 10px; border-radius: 50%; }
+.selected { border-color: var(--navy); }

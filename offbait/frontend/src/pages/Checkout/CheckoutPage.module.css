@@ -1,0 +1,4 @@
+.page { padding-block: 18px 48px; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 14px; }
+.side { align-self: start; }
+@media (min-width: 900px) { .layout { grid-template-columns: minmax(0, 3fr) minmax(300px, 2fr); gap: 32px; } }

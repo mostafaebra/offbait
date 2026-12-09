@@ -1,0 +1,15 @@
+.button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: var(--button-height); padding: 0 24px; border: 1px solid transparent; border-radius: var(--radius);
+  font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; text-align: center;
+  text-decoration: none; cursor: pointer; transition: filter var(--speed), background var(--speed);
+}
+.button:hover { filter: brightness(1.1); }
+.primary { background: var(--purple); color: var(--white); }
+.secondary { border-color: var(--navy); color: var(--navy); background: transparent; }
+.onDark { border-color: var(--salt); color: var(--salt); background: transparent; }
+.ghost { background: transparent; text-decoration: underline; text-underline-offset: 4px; }
+.button:disabled { background: #d8d8d4; border-color: transparent; color: var(--secondary); filter: none; }
+.button[aria-busy='true'] { background: var(--purple); color: var(--white); cursor: progress; }
+.spinner { width: 16px; height: 16px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin 700ms linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }

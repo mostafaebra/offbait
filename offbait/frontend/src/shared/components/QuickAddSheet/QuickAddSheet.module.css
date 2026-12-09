@@ -1,0 +1,2 @@
+.summary { display: grid; grid-template-columns: 80px 1fr; gap: 12px; align-items: center; }
+.name { font-weight: 700; text-transform: uppercase; font-size: 13px; }

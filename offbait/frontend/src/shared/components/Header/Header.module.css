@@ -1,0 +1,19 @@
+.header { position: sticky; top: 0; z-index: 10; background: var(--navy); color: var(--salt); }
+.bar { display: grid; grid-template-columns: 44px 44px 1fr 44px 44px; grid-template-areas: 'menu search logo account cart'; align-items: center; height: 60px; padding-inline: 8px; }
+.icon { position: relative; display: grid; place-items: center; width: 44px; height: 44px; color: inherit; }
+.menu { grid-area: menu; }
+.search { grid-area: search; }
+.account { grid-area: account; }
+.cart { grid-area: cart; }
+.logo { grid-area: logo; justify-self: center; }
+.nav { display: none; }
+.count { position: absolute; top: 3px; right: 2px; min-width: 16px; height: 16px; padding: 0 4px; border-radius: 8px; background: var(--purple); color: var(--white); font-size: 10px; font-weight: 700; line-height: 16px; text-align: center; }
+.dot { position: absolute; right: 9px; bottom: 9px; width: 7px; height: 7px; border-radius: 50%; background: var(--purple); }
+@media (min-width: 1024px) {
+  .bar { grid-template-columns: auto 1fr 44px 44px 44px; grid-template-areas: 'logo nav search account cart'; padding-inline: var(--gutter); column-gap: 4px; }
+  .menu { display: none; }
+  .logo { justify-self: start; }
+  .nav { grid-area: nav; display: flex; justify-content: center; align-self: stretch; gap: 8px; }
+  .nav a { display: flex; align-items: center; padding: 0 12px; border-bottom: 2px solid transparent; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; }
+  .nav a:global(.active) { border-color: var(--purple); }
+}

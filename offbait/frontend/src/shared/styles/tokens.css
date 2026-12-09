@@ -1,0 +1,24 @@
+/* From "UI Foundations" (page 10 of the design). */
+:root {
+  --beige: #d8c9a9;
+  --navy: #1e3a5f;
+  --purple: #7b5aa7;
+  --black: #1a1a1a;
+  --salt: #f6f2e9;
+  --white: #fff;
+  --secondary: #3a506a;
+  --error: #a3242f;
+  --error-bg: #f2e3de;
+  --success: #2f6b4f;
+  --line: rgb(30 58 95 / 0.2);
+
+  --font-display: 'Anton', 'Arial Narrow', sans-serif;
+  --font-body: 'Archivo', system-ui, sans-serif;
+  --font-accent: 'Permanent Marker', cursive;
+
+  --radius: 2px;
+  --button-height: 54px;
+  --gutter: 20px;
+  --max-width: 1320px;
+  --speed: 200ms;
+}

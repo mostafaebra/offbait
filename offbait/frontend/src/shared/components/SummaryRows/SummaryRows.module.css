@@ -1,0 +1,6 @@
+.rows { margin: 0; display: flex; flex-direction: column; gap: 8px; font-size: 14px; }
+.rows div { display: flex; justify-content: space-between; gap: 12px; }
+.rows dt { font-weight: 600; }
+.rows dd { margin: 0; text-align: right; overflow-wrap: anywhere; }
+.total { border-top: 1px solid var(--line); padding-top: 10px; font-size: 16px; }
+.total dd { font-weight: 700; }

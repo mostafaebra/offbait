@@ -1,0 +1,5 @@
+.head { display: flex; justify-content: space-between; gap: 12px; overflow-wrap: anywhere; }
+.head > span { flex: none; font-size: 13px; }
+.from { font-size: 13px; color: var(--secondary); overflow-wrap: anywhere; }
+.body { white-space: pre-wrap; overflow-wrap: anywhere; }
+.reply { display: inline-flex; align-items: center; align-self: flex-start; min-height: 44px; }

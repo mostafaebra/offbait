@@ -1,0 +1,5 @@
+.row { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; background: var(--salt); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; font-size: 14px; overflow-wrap: anywhere; }
+.row:hover { border-color: var(--purple); }
+.line { display: flex; justify-content: space-between; gap: 12px; }
+.line > :last-child { flex: none; }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }

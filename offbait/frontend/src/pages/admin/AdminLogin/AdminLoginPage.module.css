@@ -1,0 +1,4 @@
+.page { flex: 1; display: flex; justify-content: center; align-items: flex-start; background: var(--salt); }
+.content { width: 100%; max-width: 420px; display: flex; flex-direction: column; gap: 20px; padding: 40px var(--gutter); }
+.logo { align-self: center; }
+.content > a { align-self: center; }

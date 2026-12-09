@@ -1,0 +1,9 @@
+.item { border-top: 1px solid var(--line); }
+.item:last-of-type { border-bottom: 1px solid var(--line); }
+.summary { display: flex; align-items: center; gap: 8px; min-height: 50px; cursor: pointer; list-style: none; }
+.summary::-webkit-details-marker { display: none; }
+.badge { background: var(--purple); color: var(--white); border-radius: 10px; padding: 0 8px; font-size: 11px; font-weight: 700; }
+.chevron { margin-left: auto; display: flex; transition: rotate var(--speed); }
+.item[open] .chevron { rotate: 180deg; }
+.content { padding-bottom: 16px; font-size: 14px; }
+.content ul { padding-left: 18px; }

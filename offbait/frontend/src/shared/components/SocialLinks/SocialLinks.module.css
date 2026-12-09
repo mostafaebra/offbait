@@ -1,0 +1,2 @@
+.row { display: flex; gap: 10px; }
+.circle { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid currentColor; border-radius: 50%; font-size: 12px; font-weight: 700; text-decoration: none; }

@@ -1,0 +1,6 @@
+.slot { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.title { font-size: 12px; font-weight: 700; }
+.empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; width: 100%; aspect-ratio: 4 / 5; padding: 8px; background: var(--white); border: 1px dashed var(--navy); border-radius: var(--radius); font-size: 13px; font-weight: 600; }
+.actions { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 13px; }
+.actions button { min-height: 44px; }
+.busy { font-size: 13px; font-weight: 700; }

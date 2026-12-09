@@ -1,0 +1,5 @@
+.card { align-self: stretch; display: flex; flex-direction: column; gap: 16px; text-align: left; }
+.head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.number { font-size: 18px; font-weight: 700; }
+.sent { text-align: right; font-size: 12px; overflow-wrap: anywhere; }
+.delivery { display: flex; gap: 12px; padding: 12px; background: #e9e6dd; font-size: 13px; }

@@ -1,0 +1,6 @@
+.status { display: flex; align-items: flex-start; gap: 8px; font-weight: 700; }
+.status svg { flex: none; margin-top: 2px; }
+.live { color: var(--success); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.actions button:first-child { min-height: 46px; }
+.delete { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-left: auto; color: var(--error); font-size: 13px; font-weight: 600; }

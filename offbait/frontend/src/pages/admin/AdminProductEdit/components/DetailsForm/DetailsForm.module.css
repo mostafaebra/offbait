@@ -1,0 +1,4 @@
+.row { display: grid; grid-template-columns: 1fr; gap: 16px; align-items: start; }
+@media (min-width: 600px) { .row { grid-template-columns: 2fr 1fr; } }
+.state { font-size: 13px; font-weight: 600; text-align: center; }
+.state:empty { display: none; }

@@ -1,0 +1,21 @@
+.gallery { display: grid; grid-template-areas: 'toggle' 'stage' 'thumbs'; gap: 8px; align-content: start; }
+.toggle { grid-area: toggle; justify-self: center; display: flex; border: 1px solid var(--navy); }
+.toggle button { min-width: 72px; min-height: 36px; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.toggle button[aria-pressed='true'] { background: var(--navy); color: var(--salt); }
+.stage { grid-area: stage; position: relative; touch-action: pan-y; background: var(--salt); margin-inline: calc(var(--gutter) * -1); }
+.main { animation: swap 400ms ease; }
+@keyframes swap { from { opacity: 0; translate: 10px 0; } }
+.badge { position: absolute; top: 10px; left: 10px; background: var(--purple); color: var(--white); padding: 2px 8px; font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.arrow { position: absolute; top: calc(50% - 22px); width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--navy); border-radius: 50%; background: var(--salt); }
+.prev { left: 8px; }
+.next { right: 8px; }
+.thumbs { grid-area: thumbs; display: flex; gap: 6px; }
+.thumbs button { width: 56px; border: 2px solid transparent; }
+.thumbs button[aria-pressed='true'] { border-color: var(--navy); }
+.hint { display: none; }
+@media (min-width: 900px) {
+  .gallery { grid-template-columns: 62px 1fr; grid-template-areas: '. toggle' 'thumbs stage' '. hint'; column-gap: 12px; }
+  .stage { margin-inline: 0; }
+  .thumbs { flex-direction: column; }
+  .hint { grid-area: hint; display: block; text-align: center; font-size: 12px; color: var(--secondary); }
+}
