@@ -1,8 +1,9 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
-// The API is served from the same origin (proxied), so no CORS is needed anywhere.
-const proxy = { '/api': 'http://127.0.0.1:8000', '/uploads': 'http://127.0.0.1:8000' }
+// Keep API and upload requests same-origin while forwarding them to production.
+const proxyTarget = 'https://offbait-production.up.railway.app'
+const proxy = { '/api': proxyTarget, '/uploads': proxyTarget }
 
 export default defineConfig({
   plugins: [react()],
