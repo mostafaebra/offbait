@@ -1,6 +1,6 @@
 // Everything in [brackets] comes straight from the design and is waiting for your real details.
 export const STORE = {
-  supportEmail: '[Support email]',
+  supportEmail: 'offbaitofficial@gmail.com',
   instagramUrl: '',
   tiktokUrl: '',
   deliveryTime: '[X–Y business days]',
